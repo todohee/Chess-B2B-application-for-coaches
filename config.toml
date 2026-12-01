@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+# Same tokens as app/ui/styles/theme.css: accent, canvas, sunken, ink
+primaryColor = "#1F6A47"
+backgroundColor = "#F7F6F2"
+secondaryBackgroundColor = "#EFEEE9"
+textColor = "#17191B"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# Serves app/ui/static/ (the club logo) as a normal, browser-cached file
+enableStaticServing = true
+headless = true
+port = 8501
+runOnSave = true
